@@ -29,3 +29,8 @@ tx_hash: "0xbc5f82c939129202f32c10fbdc71ab8ed224b8c1fa0a8ebb4f69111b6a6933de"
 occupied_capacity: 21485.0 (CKB)
 data_hash: "0xc632e1aa84105366a4adfb14361164241b1dc68b000218db1e61806bbfc0be57"
 type_id: ~
+
+### Pool
+
+#### GLIA/CKB
+tx_hash: "0x78e7241a9307e20ad0ea4021fb61fc91deeb7b2b885e5f507c623c43399e8eba"
