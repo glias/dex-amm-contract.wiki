@@ -43,6 +43,6 @@ type_id: ~
 #### GLIA/CKB
 
 ```
-tx_hash: "0x78e7241a9307e20ad0ea4021fb61fc91deeb7b2b885e5f507c623c43399e8eba"
-pool_id: "0xeff0c7b3706be915f6a1ec798db16c673b7c683a39af099305a5fd467b993251"
+tx_hash: "0x4e0df07ae98fef6ab4cb0dfb1c2006425ca4c402446d94b6f9ec852b0da25e5b"
+pool_id: "0xdeabe540d91bbe1e83a43c81495a977bb4add1133d120cc236c9807061848542"
 ```
