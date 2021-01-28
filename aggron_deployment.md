@@ -16,7 +16,7 @@ index: 0
 ##### Script
 
 ```
-code_hash: 0xb7a3d73a77f315a86381247cd763fa3269b1627cbf696aa24f17b9010cccb04c
+code_hash: 0xbc1f130cb4e5ebc79207aa6eee67d3679542a2141b927b7f601c6b997b0a0d4f
 hash_type: data
 ```
 
@@ -34,7 +34,7 @@ index: 0
 ##### Script
 
 ```
-code_hash: 0x10490e5d8c7a5330db3c5067efc79464b2920b1a01db2199737d51a597633e15
+code_hash: 0xda96b9fad3e88297256257d3054e62886495aaef37d1e61fe5b5b141af74926c
 hash_type: data
 ```
 
@@ -52,7 +52,7 @@ index: 0
 ##### Script
 
 ```
-code_hash: 0xca05c537875b505c420f8cca9aa204520f9cc36c7a1d9bf85f73086cd96ced07
+code_hash: 0x4c454e1e1d7361d0f0339eba7f8cb88842c547f5a414d0da76c9d5da2ab2ffe2
 hash_type: data
 ```
 
@@ -70,7 +70,7 @@ index: 0
 ##### Script
 
 ```
-code_hash: 0xc632e1aa84105366a4adfb14361164241b1dc68b000218db1e61806bbfc0be57
+code_hash: 0x1ee8351c40b1b3972a62b40d2fa663edfd3ec2a838dc2b8ae6bba592d943fa4c
 hash_type: data
 ```
 
