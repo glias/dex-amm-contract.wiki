@@ -81,7 +81,7 @@ hash_type: data
 ##### Outpoint
 
 ```
-tx_hash: 0xfaa52131fb5facd405d6dbf7672d9f4b3e962ce4eaa7d0427b1482058e955e50
+tx_hash: 0xd6e6fe7b59874ed34105de801cbd6da47f5d93747d6c4ee43c4da49aac9e1c19
 index: 0
 ````
 
@@ -89,9 +89,9 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000016 
-info.type_script_hash: 0xdeabe540d91bbe1e83a43c81495a977bb4add1133d120cc236c9807061848542
-                                                   ||
-pool_id:               0xdeabe540d91bbe1e83a43c81495a977bb4add1133d120cc236c9807061848542
+info.type_script_hash: 0xcdcda3726a8ccc75badcfa1b87c2dd11fd714bb8ba238de8b5eda84d0311ec18
+
+pool_id:               0xcdcda3726a8ccc75badcfa1b87c2dd11fd714bb8ba238de8b5eda84d0311ec18
 
 info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ffd5a3a11d0deabe540d91bbe1e83a43c81495a977bb4add1133d120cc236c9807061848542
 ```
@@ -99,6 +99,6 @@ info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ff
 ##### Genesis Liquidity
 
 ```
-tx_hash: 0x156d19a260d5b46b026291c0be2c81882019900facc0e4ea810ff32944dbbc44
+tx_hash: 0xa407f8256589edb4eb865279bd606fd2beaf2c1669cbd46e4169029dd2975db1
 index: 0
 ```
