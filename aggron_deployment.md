@@ -99,6 +99,6 @@ info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ff
 ##### Genesis Liquidity
 
 ```
-tx_hash: 0x3ae3e7dd2f8c2e485b6b32e89b74410dcde3e4e1de84e699ba730ca2d89a3e8a
+tx_hash: 0x2002d615fe43670b7637199129945893d7090ae7d968cd59aad20ec1161a56b3
 index: 0
 ```
