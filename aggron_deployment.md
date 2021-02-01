@@ -56,21 +56,21 @@ code_hash: 0x4c454e1e1d7361d0f0339eba7f8cb88842c547f5a414d0da76c9d5da2ab2ffe2
 hash_type: data
 ```
 
-#### Swap Order Lock Script
+#### Swap Lock Script
 
 occupied_capacity: 21485.0 (CKB)
 
 ##### Outpoint
 
 ```
-tx_hash: 0x0fd664cfb9873de748eff0a9a5757b8d38485b4607ac11895a6eb74d27e5e80d
+tx_hash: 87b92b0a936b55d8736aea775fa61c74615ee2e27a232ca7db2c82a7759cbc16
 index: 0
 ````
 
 ##### Script
 
 ```
-code_hash: 0x54a0fc9709b02c18eb4046727ca12fc84bef915171e9aa3284fc2d066dc7c9ea
+code_hash: 0xc2762ba87b05c36a563f66d109788dad24afed89d04610fa92d8d1701dacc0b5
 hash_type: data
 ```
 
