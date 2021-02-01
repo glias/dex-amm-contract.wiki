@@ -168,7 +168,7 @@ info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4
 #### Outpoint
 
 ```
-tx_hash: 0x77f7788d3e45300e843b4b406fdee663ab910bd039bb6a3f8fa34e5152b683dd
+tx_hash: 0x6b37993c35afb14a1e8773717a9d99cda46111e43e952f21ff584f21421bc6ae
 index: 0
 ```
 
