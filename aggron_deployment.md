@@ -163,7 +163,7 @@ pool_id:                0xa9488c2b3a7cd43f6a2b6486bc12de8865e75e06d32f49a9645b55
 info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4529be7c44a9488c2b3a7cd43f6a2b6486bc12de8865e75e06d32f49a9645b55aed0dca24e
 ```
 
-#### ckDAI/CKB
+#### ckUSDT/CKB
 
 #### Outpoint
 
