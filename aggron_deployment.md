@@ -142,3 +142,43 @@ pool_id:               0xe33a7fbe888ebdaf752ceb1def72fcf0c9f472d58ca98069e043ed5
 
 info.lock_script_args: 0xb9ccb77c0ae17a96acd2faa73c62c41b03bdd3d75c28eb30e814bdba5c49a48de33a7fbe888ebdaf752ceb1def72fcf0c9f472d58ca98069e043ed5fdf1ce9c4
 ```
+
+#### ckUSDC/CKB
+
+#### Outpoint
+
+```
+tx_hash: 0xcfd7ed807d39de925a1dc2617e7c09dc1e704584799c36863be8405dddb6fa0c
+index: 0
+```
+
+#### Script
+
+```
+info.type_script_args:  0x0000000000000000000000000000000000000000000000000000000000000014
+info.type_script_hash:  0xa9488c2b3a7cd43f6a2b6486bc12de8865e75e06d32f49a9645b55aed0dca24e
+
+pool_id:                0xa9488c2b3a7cd43f6a2b6486bc12de8865e75e06d32f49a9645b55aed0dca24e
+
+info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4529be7c44a9488c2b3a7cd43f6a2b6486bc12de8865e75e06d32f49a9645b55aed0dca24e
+```
+
+#### ckDAI/CKB
+
+#### Outpoint
+
+```
+tx_hash: 0x77f7788d3e45300e843b4b406fdee663ab910bd039bb6a3f8fa34e5152b683dd
+index: 0
+```
+
+#### Script
+
+```
+info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000015
+info.type_script_hash: 0xa6a8c24cc7f5b94871057fbf74a199a4af734ea40565ad2eb937a310f032c9c3
+
+pool_id:               0xa6a8c24cc7f5b94871057fbf74a199a4af734ea40565ad2eb937a310f032c9c3
+
+info.lock_script_args: 0xdedbf35f9640cfdc3cc0de40ffd99d5d49ba3ef7325f5ad2180aa4a92358eb51a6a8c24cc7f5b94871057fbf74a199a4af734ea40565ad2eb937a310f032c9c3
+```
