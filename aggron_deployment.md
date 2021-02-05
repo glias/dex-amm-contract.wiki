@@ -34,7 +34,7 @@ index: 0
 ##### Script
 
 ```
-type_id: "0x74f5bee3f3ebc5ff31dbeb4da1b37099dfde61fe5f251375fe3ca9618542cca2"
+code_hash: "0x74f5bee3f3ebc5ff31dbeb4da1b37099dfde61fe5f251375fe3ca9618542cca2"
 hash_type: data
 ```
 
