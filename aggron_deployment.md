@@ -4,7 +4,7 @@
 
 #### Info Type Script
 
-occupied_capacity: 99437.0 (CKB)
+occupied_capacity: 119982.0 (CKB)
 
 ##### Outpoint
 
@@ -17,12 +17,12 @@ index: 0
 
 ```
 type_id: "0x2e44a62e4e447a2ae5acd0ca186a95f25f86d13571f6a177c5658ab0e63591e9"
-hash_type: data
+hash_type: type
 ```
 
 #### Info Lock Script
 
-occupied_capacity: 25581.0 (CKB)
+occupied_capacity: 25646.0 (CKB)
 
 ##### Outpoint
 
@@ -34,13 +34,13 @@ index: 0
 ##### Script
 
 ```
-type_id: "0x8d35ff0c7402fd3ae7b1b90a854fb4d87c12d3956b7e40c9e973496753d7c1c6"
+type_id: "0x74f5bee3f3ebc5ff31dbeb4da1b37099dfde61fe5f251375fe3ca9618542cca2"
 hash_type: data
 ```
 
 #### Liquidity Lock Script
 
-occupied_capacity: 17389.0 (CKB)
+occupied_capacity: 17454.0 (CKB)
 
 ##### Outpoint
 
@@ -52,13 +52,13 @@ index: 0
 ##### Script
 
 ```
-type_id: "0x9a81903addf2e696bf24ccbf7a28fec191249ae8f678c65fe813c1cea8a331b9"
-hash_type: data
+type_id: "0x74bfec21398da1990285d70df943b01e84399be1b6cf19e916f72f4e44bdb225"
+hash_type: type
 ```
 
 #### Swap Lock Script
 
-occupied_capacity: 21485.0 (CKB)
+occupied_capacity: 25646.0 (CKB)
 
 ##### Outpoint
 
@@ -70,8 +70,8 @@ index: 0
 ##### Script
 
 ```
-code_hash: 0xe3f6cb7bbdeb241eb8cff071092d9ecc643fc99451ec0f50e67dc0dfab08ff47
-hash_type: data
+code_hash: 0x9a81903addf2e696bf24ccbf7a28fec191249ae8f678c65fe813c1cea8a331b9
+hash_type: type
 ```
 
 ### Info + Pool
@@ -81,7 +81,7 @@ hash_type: data
 ##### Outpoint
 
 ```
-tx_hash: 0x940cc7cb4c8c08b0dbcd975a0349151a8927c4ceb8fa50b118e108096d9be920
+tx_hash: 0xa47be876074418d2d31ace9b2fc85a0a155b74efaaaecf69dd9acb540d5401e2
 index: 0
 ````
 
@@ -89,11 +89,11 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000016
-info.type_script_hash: 0xe6b60edd8c90130829a2ee360c356069aba738fae25b9f89ebe3fbb31e5076a6
+info.type_script_hash: 0xcc83ad9e0bca476d28849c1ec440d0f630b6ba24e1a67879873aa62483cc76da
 
-pool_id:               0xe6b60edd8c90130829a2ee360c356069aba738fae25b9f89ebe3fbb31e5076a6
+pool_id:               0xcc83ad9e0bca476d28849c1ec440d0f630b6ba24e1a67879873aa62483cc76da
 
-info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ffd5a3a11d0e6b60edd8c90130829a2ee360c356069aba738fae25b9f89ebe3fbb31e5076a6
+info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ffd5a3a11d0cc83ad9e0bca476d28849c1ec440d0f630b6ba24e1a67879873aa62483cc76da
 ```
 
 #### ckETH/CKB
@@ -101,7 +101,7 @@ info.lock_script_args: 0xbfb315567328439666a3a56a3f5cf7ea671142c24189404c306c5ff
 ##### Outpoint
 
 ```
-tx_hash: 0xa0ae26be3174c78f2941a57686b673fa8b7f2552ad5c5e50d32249034a9a15a6
+tx_hash: 0x0d3309afee123a25b34aa68e875ef18087938393b317714bbca7c10c85415b49
 index: 0
 ```
 
@@ -109,11 +109,11 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000012
-info.type_script_hash: 0xff8e6c3958aea0757a7ece8447c0c2a9f72358079a47e35cfbca28c814f72148
+info.type_script_hash: 0x0172c793c8c8f1053790194b09d15e9b1854a409193afb08696941340a68f10d
 
-pool_id:               0xff8e6c3958aea0757a7ece8447c0c2a9f72358079a47e35cfbca28c814f72148
+pool_id:               0x0172c793c8c8f1053790194b09d15e9b1854a409193afb08696941340a68f10d
 
-info.lock_script_args: 0x2bcb3284b31c158289675e6aa034a8bbb4f5983d7ced89fea55ebadd35a04837ff8e6c3958aea0757a7ece8447c0c2a9f72358079a47e35cfbca28c814f72148
+info.lock_script_args: 0x2bcb3284b31c158289675e6aa034a8bbb4f5983d7ced89fea55ebadd35a048370172c793c8c8f1053790194b09d15e9b1854a409193afb08696941340a68f10d
 ```
 
 #### ckDAI/CKB
@@ -121,7 +121,7 @@ info.lock_script_args: 0x2bcb3284b31c158289675e6aa034a8bbb4f5983d7ced89fea55ebad
 #### Outpoint
 
 ```
-tx_hash: 0x2fb4163ace06be502f7f50cca5f39f7aca653332c458d113eb4d78c3c23cfa7c
+tx_hash: 0xad2ee4ec308439510c47b1cdc494cfd9b1dc929003c587123ccc938644e0f33c
 index: 0
 ```
 
@@ -129,11 +129,11 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000013
-info.type_script_hash: 0xcf9955595c8b5646d58612b6b9ab18e856cffb964d6cf9ea5753b40a0b7706ac
+info.type_script_hash: 0xcc895cf052ddab3c297a57ece24fd11d8a52f38e20f79abeed058df8febd2c73
 
-pool_id:               0xcf9955595c8b5646d58612b6b9ab18e856cffb964d6cf9ea5753b40a0b7706ac
+pool_id:               0xcc895cf052ddab3c297a57ece24fd11d8a52f38e20f79abeed058df8febd2c73
 
-info.lock_script_args: 0xb9ccb77c0ae17a96acd2faa73c62c41b03bdd3d75c28eb30e814bdba5c49a48dcf9955595c8b5646d58612b6b9ab18e856cffb964d6cf9ea5753b40a0b7706ac
+info.lock_script_args: 0xb9ccb77c0ae17a96acd2faa73c62c41b03bdd3d75c28eb30e814bdba5c49a48dcc895cf052ddab3c297a57ece24fd11d8a52f38e20f79abeed058df8febd2c73
 ```
 
 #### ckUSDC/CKB
@@ -141,7 +141,7 @@ info.lock_script_args: 0xb9ccb77c0ae17a96acd2faa73c62c41b03bdd3d75c28eb30e814bdb
 #### Outpoint
 
 ```
-tx_hash: 0xbd90a83f1256b86435526b10286c6e911a20280e0b86580a5c609c786da0d06d
+tx_hash: 0x74897f8bc4827e1008651ac9733e036b0afef277840b683bbf5d2b7a20ce0ce8
 index: 0
 ```
 
@@ -149,11 +149,11 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000014
-info.type_script_hash: 0xb59d090dfb4f1dfa0eef70cc909a401d272184f2b0e28726e526cd490fd6b980
+info.type_script_hash: 0x56b7a604a700f6d8e263c07ef762c07b8f325e731e84844bb0468711a764638a
 
-pool_id:               0xb59d090dfb4f1dfa0eef70cc909a401d272184f2b0e28726e526cd490fd6b980
+pool_id:               0x56b7a604a700f6d8e263c07ef762c07b8f325e731e84844bb0468711a764638a
 
-info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4529be7c44b59d090dfb4f1dfa0eef70cc909a401d272184f2b0e28726e526cd490fd6b980
+info.lock_script_args: 0xdedbf35f9640cfdc3cc0de40ffd99d5d49ba3ef7325f5ad2180aa4a92358eb5156b7a604a700f6d8e263c07ef762c07b8f325e731e84844bb0468711a764638a
 ```
 
 #### ckUSDT/CKB
@@ -161,7 +161,7 @@ info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4
 #### Outpoint
 
 ```
-tx_hash: 0xe9de8e405d9150f83a1cb51ae56c4b6fced9db0ecfeeaf52535186d70d29bd80
+tx_hash: 0x54946db600ef26df0543e03f3ce79b117599550109b405a5935bc214f78c9344
 index: 0
 ```
 
@@ -169,9 +169,9 @@ index: 0
 
 ```
 info.type_script_args: 0x0000000000000000000000000000000000000000000000000000000000000015
-info.type_script_hash: 0x3a5a3fb5cbc913f3e12897aa4e11906bde158b1181c99e0d2400103e7dbc092b
+info.type_script_hash: 0x3338e0e4d2a9156d305643fdbd6f7de7e1c8b865fa6860c07e1fa5d9087c76b2
 
-pool_id:               0x3a5a3fb5cbc913f3e12897aa4e11906bde158b1181c99e0d2400103e7dbc092b
+pool_id:               0x3338e0e4d2a9156d305643fdbd6f7de7e1c8b865fa6860c07e1fa5d9087c76b2
 
-info.lock_script_args: 0xdedbf35f9640cfdc3cc0de40ffd99d5d49ba3ef7325f5ad2180aa4a92358eb513a5a3fb5cbc913f3e12897aa4e11906bde158b1181c99e0d2400103e7dbc092b
+info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4529be7c443338e0e4d2a9156d305643fdbd6f7de7e1c8b865fa6860c07e1fa5d9087c76b2
 ```
