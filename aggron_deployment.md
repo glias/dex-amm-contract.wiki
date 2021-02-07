@@ -175,3 +175,7 @@ pool_id:               0x3338e0e4d2a9156d305643fdbd6f7de7e1c8b865fa6860c07e1fa5d
 
 info.lock_script_args: 0xb57fe9c1686c36acf1654c971144b3ccd6699a0ab8eddba3eaf7ea4529be7c443338e0e4d2a9156d305643fdbd6f7de7e1c8b865fa6860c07e1fa5d9087c76b2
 ```
+
+
+## TokenList
+https://github.com/glias/pool/blob/develop/apps/server/token_list.json
