@@ -9,14 +9,14 @@ occupied_capacity: 119982.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0x9513637afa76c1966ad06c34c5708c127802fddee4243dcd18561b5948b3330d
+tx_hash: 0x267a07cd17f9354e30e7bbd02d5ae61faf40f495622f5a2a84a1c663eca06301
 index: 0
 ```
 
 ##### Script
 
 ```
-type_id: "0x6ce7953153d5bc74ff7ebd15a66b2a827f71db171008e45f15c67648d763534a"
+type_id: "0x2e44a62e4e447a2ae5acd0ca186a95f25f86d13571f6a177c5658ab0e63591e9"
 hash_type: type
 ```
 
@@ -27,15 +27,15 @@ occupied_capacity: 25646.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0x611833ecfb298026d554ce3a8183d8c31867172b12d1ef81d45d6c1d91f0d5fc
+tx_hash: 0xc2f00dc7a1028874564ef556dd7d8f5dd627506614848f42dad808640a4a8803
 index: 0
 ```
 
 ##### Script
 
 ```
-code_hash: "0x74f5bee3f3ebc5ff31dbeb4da1b37099dfde61fe5f251375fe3ca9618542cca2"
-hash_type: data
+type_id: "0x8d35ff0c7402fd3ae7b1b90a854fb4d87c12d3956b7e40c9e973496753d7c1c6"
+hash_type: type
 ```
 
 #### Liquidity Lock Script
@@ -45,7 +45,7 @@ occupied_capacity: 17454.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0x74b0d1a9dcae10b3d9f6dd86bdd06abde1df9a0a6a4866afab20bcb3413a56a0
+tx_hash: 0x93fca4df3e4a4129ce91d41d15ea6d2c8d2fc3cc1d3822ad6e6ffd2454cf70dc
 index: 0
 ```
 
@@ -63,7 +63,7 @@ occupied_capacity: 25646.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0xc48d1abd6b37b4fcf9525d361e0c528b4c9bcae82e1f6b1bc2743a401aef7206
+tx_hash: 0x78d87f03206e0d1c378b203b67f2c65ee5546b59d057525065a000a68bbf6e70
 index: 0
 ````
 
