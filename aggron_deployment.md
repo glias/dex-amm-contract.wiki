@@ -9,14 +9,14 @@ occupied_capacity: 119982.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0x94ddb96f24a64cec41e25c57d3fafeb17b306a5a15a1715c839a8b6518fa5ef3
+tx_hash: 0942a05b6a71bf45be60362b4c96030385835ad7d6767c8ff57484d8229891b7
 index: 0
 ```
 
 ##### Script
 
 ```
-type_id: "0xd11b1beb2a4b1a9ad7a211511e76fbfcf7747ea4c2c47fbca43f0e51d3562c84"
+type_id: "0x2ee1f563be3859eca015b195fd66a750e19b9457b87891539fb819761a15b7c2"
 hash_type: type
 ```
 
